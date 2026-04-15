@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eyewear Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+    body { background: #fdfdfd; color: #333; }
+
+    /* Header */
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 50px; background-color: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky; top: 0; z-index: 100;
+    }
+    header h1 { font-size: 24px; font-weight: 600; }
+    nav a { margin-left: 20px; text-decoration: none; color: #333; font-weight: 500; }
+    nav a:hover { color: #007bff; }
+
+    /* Hero */
+    .hero {
+      display: flex; align-items: center; justify-content: center;
+      background: url('https://images.pexels.com/photos/277430/pexels-photo-277430.jpeg?auto=compress&cs=tinysrgb&w=1350') center/cover no-repeat;
+      height: 80vh; color: #fff; text-align: center;
+      position: relative;
+    }
+    .hero::after {
+      content: ''; position: absolute; top:0; left:0; width:100%; height:100%;
+      background: rgba(0,0,0,0.4);
+    }
+    .hero-content { position: relative; z-index: 1; max-width: 700px; }
+    .hero-content h2 { font-size: 48px; margin-bottom: 20px; }
+    .hero-content p { font-size: 18px; margin-bottom: 30px; }
+    .hero-content a {
+      display: inline-block; padding: 12px 30px; background: #007bff; color: #fff;
+      text-decoration: none; border-radius: 4px; font-weight: 600;
+    }
+    .hero-content a:hover { background: #0056b3; }
+
+    /* Products */
+    .products { padding: 60px 50px; background: #f9f9f9; }
+    .products h3 { text-align: center; margin-bottom: 40px; font-size: 32px; }
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px; }
+    .product { background: #fff; padding: 20px; border-radius: 8px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    .product img { width: 100%; height: 200px; object-fit: cover; border-radius: 6px; margin-bottom: 15px; }
+    .product h4 { margin-bottom: 10px; font-size: 18px; }
+    .product p { font-size: 16px; color: #555; margin-bottom: 10px; }
+    .product span { font-weight: 600; color: #007bff; }
+
+    /* Promotion */
+    .promo {
+      display: flex; align-items: center; justify-content: center;
+      padding: 60px 50px; background: #007bff; color: #fff; text-align: center;
+      flex-direction: column;
+    }
+    .promo h3 { font-size: 36px; margin-bottom: 20px; }
+    .promo p { font-size: 18px; margin-bottom: 25px; }
+    .promo a {
+      display: inline-block; padding: 12px 30px; background: #fff; color: #007bff;
+      text-decoration: none; border-radius: 4px; font-weight: 600;
+    }
+    .promo a:hover { background: #e6e6e6; }
+
+    /* Footer */
+    footer { background: #222; color: #ccc; padding: 40px 50px; text-align: center; }
+    footer a { color: #fff; margin: 0 10px; text-decoration: none; }
+    footer a:hover { color: #007bff; }
+
+    @media(max-width: 768px) {
+      .hero-content h2 { font-size: 36px; }
+      .hero-content p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Eyewear Store</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="./shop.html">Shop</a>
+      <a href="./aboutpage.html">About</a>
+      <a href="./contactpage.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Stylish Eyewear For Every Occasion</h2>
+      <p>Discover our latest collection of sunglasses and frames.</p>
+      <a href="/shop.html">Shop Now</a>
+    </div>
+  </section>
+
+  <section class="products">
+    <h3>Featured Products</h3>
+    <div class="product-grid">
+      <div class="product">
+        <img src="https://images.pexels.com/photos/46710/pexels-photo-46710.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Sunglasses">
+        <h4>Classic Sunglasses</h4>
+        <p>Elegant and timeless design</p>
+        <span>$120</span>
+      </div>
+      <div class="product">
+        <img src="https://images.pexels.com/photos/46710/pexels-photo-46710.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Designer Glasses">
+        <h4>Designer Frames</h4>
+        <p>Lightweight & stylish</p>
+        <span>$150</span>
+      </div>
+      <div class="product">
+        <img src="https://images.pexels.com/photos/46710/pexels-photo-46710.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Designer Glasses">  
+          <p>Comfortable for active lifestyles</p>
+        <span>$100</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="promo">
+    <h3>Spring Sale — Up to 30% Off!</h3>
+    <p>Get your favorite eyewear before the season ends.</p>
+    <a href="#">Shop Sale</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Eyewear Store. All rights reserved.</p>
+    <div>
+      <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+</body>
+</html>

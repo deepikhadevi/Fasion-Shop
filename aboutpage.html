@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Eyewear Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Montserrat', sans-serif; }
+    body { background:#fdfdfd; color:#333; }
+
+    header {
+      display:flex; justify-content:space-between; align-items:center;
+      padding:20px 50px; background-color:#fff; box-shadow:0 2px 5px rgba(0,0,0,0.1);
+      position:sticky; top:0; z-index:100;
+    }
+    header h1 { font-size:24px; font-weight:600; }
+    nav a { margin-left:20px; text-decoration:none; color:#333; font-weight:500; }
+    nav a:hover { color:#007bff; }
+
+    .hero {
+      display:flex; align-items:center; justify-content:center;
+      background: url('https://images.pexels.com/photos/277430/pexels-photo-277430.jpeg?auto=compress&cs=tinysrgb&w=1350') center/cover no-repeat;
+      height:50vh; color:#fff; text-align:center; position:relative;
+    }
+    .hero::after {
+      content:''; position:absolute; top:0; left:0; width:100%; height:100%;
+      background: rgba(0,0,0,0.4);
+    }
+    .hero-content { position:relative; z-index:1; max-width:700px; }
+    .hero-content h2 { font-size:42px; margin-bottom:15px; }
+    .hero-content p { font-size:18px; }
+
+    .content { padding:60px 50px; max-width:1000px; margin:0 auto; }
+    .content h3 { font-size:32px; margin-bottom:20px; text-align:center; }
+    .content p { font-size:18px; line-height:1.6; margin-bottom:20px; }
+
+    .team { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:30px; margin-top:40px; }
+    .member { text-align:center; background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1); }
+    .member img { width:100%; height:200px; object-fit:cover; border-radius:6px; margin-bottom:15px; }
+    .member h4 { margin-bottom:10px; font-size:18px; }
+    .member p { font-size:16px; color:#555; }
+
+    footer { background:#222; color:#ccc; padding:40px 50px; text-align:center; }
+    footer a { color:#fff; margin:0 10px; text-decoration:none; }
+    footer a:hover { color:#007bff; }
+
+    @media(max-width:768px){
+      .hero-content h2 { font-size:32px; }
+      .hero-content p { font-size:16px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Eyewear Store</h1>
+  <nav>
+      <a href="/">Home</a>
+      <a href="./shop.html">Shop</a>
+      <a href="./aboutpage.html">About</a>
+      <a href="./contactpage.html">Contact</a>
+    </nav>
+  </header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>About Eyewear Store</h2>
+    <p>Learn more about our story, mission, and passion for stylish eyewear.</p>
+  </div>
+</section>
+
+<section class="content">
+  <h3>Our Story</h3>
+  <p>Founded in 2020, Eyewear Store began with a simple mission: to provide high-quality, stylish eyewear for every occasion. Our curated collection combines classic designs with modern trends, ensuring that every customer finds the perfect pair.</p>
+  <p>We believe eyewear is not just an accessory — it’s a statement. From premium frames to sunglasses that protect your eyes, our products reflect both quality and style.</p>
+
+  <h3>Meet Our Team</h3>
+  <div class="team">
+    <div class="member">
+      <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Founder">
+      <h4>Jane Doe</h4>
+      <p>Founder & Designer</p>
+    </div>
+    <div class="member">
+      <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Marketing Lead">
+      <h4>John Smith</h4>
+      <p>Marketing Lead</p>
+    </div>
+    <div class="member">
+      <img src="https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Operations Head">
+      <h4>Emily Johnson</h4>
+      <p>Operations Head</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Eyewear Store. All rights reserved.</p>
+  <div>
+    <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+  </div>
+</footer>
+
+</body>
+</html>
